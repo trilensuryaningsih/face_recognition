@@ -1,0 +1,15 @@
+{
+  "classifier_type": "cosine_similarity",
+  "cosine_db_path": "model_output/cosine_db_embeddings.npy",
+  "cosine_labels_path": "model_output/cosine_db_labels.npy",
+  "label_encoder_path": "model_output/label_encoder.pkl",
+  "label_map_path": "model_output/label_map.json",
+  "embedding_dim": 512,
+  "recognition_threshold": 0.6,
+  "face_min_size": 40,
+  "num_classes": 87,
+  "valid_classes": 87,
+  "zero_shot_classes": [],
+  "db_size": 1481,
+  "top1_loo_train": 0.9851
+}

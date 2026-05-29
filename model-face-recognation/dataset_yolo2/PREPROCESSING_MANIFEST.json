@@ -1,0 +1,65 @@
+{
+  "preprocessing_date": "2026-05-10 14:53:37",
+  "source_dataset": {
+    "path": "C:\\Users\\HP\\Downloads\\hmsi-rtk\\hmsi-rtk\\model-face-recognation\\hmsi ori",
+    "total_people": 87,
+    "total_images": 940
+  },
+  "preprocessing_steps": [
+    "Load images from hmsi ori/",
+    "Resize to 160x160",
+    "Convert to grayscale",
+    "Normalize intensity with autocontrast",
+    "Save as JPEG (quality=95)",
+    "Apply lightweight augmentation to train only",
+    "Stratified split: 80% train, 20% val"
+  ],
+  "filtering_criteria": {
+    "min_images_per_person": 3,
+    "valid_people_count": 87,
+    "excluded_people_count": 0,
+    "excluded_people": []
+  },
+  "preprocess_settings": {
+    "resize": [
+      160,
+      160
+    ],
+    "color_mode": "grayscale",
+    "normalization": "autocontrast",
+    "train_augmentation": true,
+    "augmentations_per_image": 1,
+    "random_seed": 42
+  },
+  "split_information": {
+    "split_ratio": "80-20",
+    "stratification": "StratifiedShuffleSplit (preserves class distribution)",
+    "random_seed": 42
+  },
+  "output_dataset": {
+    "location": "C:\\Users\\HP\\Downloads\\hmsi-rtk\\hmsi-rtk\\model-face-recognation\\dataset_yolo2",
+    "format": "JPEG (quality=95)",
+    "train": {
+      "path": "C:\\Users\\HP\\Downloads\\hmsi-rtk\\hmsi-rtk\\model-face-recognation\\dataset_yolo2\\train",
+      "total_images": 1504,
+      "total_people": 87
+    },
+    "val": {
+      "path": "C:\\Users\\HP\\Downloads\\hmsi-rtk\\hmsi-rtk\\model-face-recognation\\dataset_yolo2\\val",
+      "total_images": 188,
+      "total_people": 87
+    }
+  },
+  "quality_assurance": {
+    "corrupted_files_found": 0,
+    "corrupted_files_action": "Skipped during copy",
+    "image_format_check": "All images verified for integrity"
+  },
+  "statistics": {
+    "total_images_processed": 1692,
+    "copy_success_rate": "100.0%",
+    "total_copy_errors": 0,
+    "train_augmented_images": 752,
+    "val_augmented_images": 0
+  }
+}

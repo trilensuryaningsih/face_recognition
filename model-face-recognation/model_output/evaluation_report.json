@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-05-10 15:11:30",
+  "val_images_total": 188,
+  "detection_rate": 0.9947,
+  "no_detection_count": 1,
+  "top1_accuracy": 0.9681,
+  "top5_accuracy": 0.9947,
+  "avg_inference_ms": 495.44,
+  "max_inference_ms": 3681.81,
+  "classifier_type": "cosine_similarity",
+  "recognition_threshold": 0.6,
+  "num_classes": 87,
+  "targets_met": {
+    "top1_acc_90pct": true,
+    "top5_acc_97pct": true,
+    "inference_500ms": true,
+    "artifacts_saved": true
+  },
+  "artifacts": [
+    "model_output/cosine_db_embeddings.npy",
+    "model_output/cosine_db_labels.npy",
+    "model_output/label_encoder.pkl",
+    "model_output/label_map.json",
+    "model_output/model_config.json",
+    "model_output/evaluation_report.json"
+  ]
+}

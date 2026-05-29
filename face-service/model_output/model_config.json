@@ -1,0 +1,15 @@
+{
+  "embeddings_db_path": "model_output/embeddings_db.npy",
+  "embeddings_labels_path": "model_output/embeddings_labels.npy",
+  "label_map_path": "model_output/label_map.json",
+  "embedding_dim": 512,
+  "recognition_threshold": 0.50,
+  "face_min_size": 40,
+  "det_conf_min": 0.80,
+  "mtcnn_thresholds": [0.6, 0.7, 0.7],
+  "num_classes": 87,
+  "top1_accuracy_embedding_val": 1.0,
+  "top5_accuracy_embedding_val": 1.0,
+  "avg_inference_ms": 155.88,
+  "note": "Menggunakan MTCNN + FaceNet + Cosine Similarity. Tanpa SVM."
+}
